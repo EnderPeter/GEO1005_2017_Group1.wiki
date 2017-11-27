@@ -17,6 +17,10 @@ The following functions are required by users of this SDSS:
 * SDSS should be ‘bidirectional’. Commander in the center office make decisions mentioned above with the assistance from the system. Police officers on the field and civilians in danger could also use their end of system (Mission APP or SOS APP) to provide up-to-date information about incident. These information will be sent back to SDSS as input to augment the decision. Under this concept, field-end of system (Mission APP or SOS APP) should be fast and easy to use, with just a few buttons to send feedback information.
 * For each incident, after it’s resolved, SDSS should mark it as ‘closed’ and remove it from the interface. A statistic report with all useful information, as casualty status, damage caused and police officers involved will be generated for post-crisis management and further case-study.
 
+Below is the flow chart for our SDSS:
+
+![Flow Chart of SDSS](https://github.com/EnderPeter/GEO1005_2017_Group1/blob/master/Flow%20Chart%20SDSS.png)
+
 
 
 
