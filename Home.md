@@ -1,1 +1,3 @@
-Welcome to the GEO1005_2017_Group1 wiki!
+GEO1005_2017_Group1: Herrera M.,Micha I. and Wang X.
+
+Plugin developed for the course GEO1005 Spatial Decision Support Systems (SDSS) for Planning and Crisis Management at the University of Technology in Delft.
