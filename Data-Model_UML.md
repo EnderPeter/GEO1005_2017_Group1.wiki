@@ -1,10 +1,18 @@
 ![](https://github.com/EnderPeter/GEO1005_2017_Group1/blob/master/UML%20(3).png)
 
+
+
+
+
+
+
+
+
 **Information needed**
 Real Terrorism attack:
-•	What happened?
-•	Location of terrorism attack
-•	What time did the terrorism attack start?
+* 	What happened?
+* 	Location of terrorism attack
+* 	What time did the terrorism attack start?
 Dynamic information:
 •	What area is threatened?
 •	What is the Level of the threat?
