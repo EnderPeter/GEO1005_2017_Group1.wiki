@@ -9,25 +9,6 @@ Below is the sketch of UI (User Interface) of our system in QGIS:
    1.2 Once the situation is loaded, the user will be able to choose any of the incidents and check all relevant information related to each of them(location, number of attackers, timestamp, whether they are armed or not and casualty status). This information will help to decide which incident will be tackled first.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-![Log-In Screen](https://github.com/EnderPeter/GEO1005_2017_Group1/blob/master/UI_0.JPG)
-
 2. Main Interface
 
 ![Main Interface](https://github.com/EnderPeter/GEO1005_2017_Group1/blob/master/UI_1.JPG)
