@@ -12,7 +12,7 @@ Below is the sketch of UI (User Interface) of our system in QGIS:
 
 2. Main Interface
 
-![Main Interface](https://github.com/EnderPeter/GEO1005_2017_Group1/blob/master/UI_1.JPG)
+![](https://github.com/EnderPeter/GEO1005_2017_Group1/blob/master/ui2.png)
 
 3. Incident Interface
 
