@@ -12,6 +12,6 @@ PRS (Police Response System) is a Plugin developed for the course GEO1005 Spatia
 
 - Police Response System is using as background map  "Open Streetmap" running directly from the plugin, so it works even if you don't have installed the OSM-plugin.
 
-Note: The UI design has detailed information about the execution flow of the plugin. 
+**Note:** The UI design has detailed information about the execution flow of the plugin. 
 
 
