@@ -36,7 +36,7 @@ The user could also choose one of the police stations and check information by c
 Based on the road/ block points, the  shortest distance (least travel time) between a police station and incident location, 
 and the up-to-date police stations information,  the user will make decisions on how many police officers from which station will be deployed to the incident on which route.
 
-![](https://github.com/EnderPeter/GEO1005_2017_Group1/blob/master/ui3.png)
+![](https://github.com/EnderPeter/GEO1005_2017_Group1/blob/master/ui4.png)
 
 
 
