@@ -19,8 +19,6 @@ Once the situation is loaded, the user will be able to choose any of the inciden
 Also, escape routes from incident location to nearby neighborhoods are market on the map. Commander could decide, how many police forces should be sent to which intersection to intercept the terrorists.
 
 
-![](https://github.com/EnderPeter/GEO1005_2017_Group1/blob/master/ui4.png)
-
 
 
 
