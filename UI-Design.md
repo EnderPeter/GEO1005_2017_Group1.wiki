@@ -16,7 +16,7 @@ Once the situation is loaded, the user will be able to choose any of the inciden
 
 
 ### 3. Roads-Blocks Interface
-Once the incident is selected, the user can create a danger zone based on a radius in meters. This radius will be decided by the user as it depends on different factors as the kind of weapons, if the terrorist is using vehicles or not, the incident location, and others. After a new buffer zone is created, the user is able to push "block Points" and to calculate the roads to be blocked by intersecting the border of the danger zone with the road network.The road-block points coordinates will be deployed in a table.
+Once the incident is selected, the user can create a danger zone based on a radius in meters. This radius will be decided by the user as it depends on different factors as the kind of weapons, if the terrorist is using vehicles or not, the incident location, and others. After a new buffer zone is created, the user is able to click "block Points" and to calculate the roads to be blocked by intersecting the border of the danger zone with the road network.The road-block points coordinates will be displayed in a table.
 
 
 ![](https://github.com/EnderPeter/GEO1005_2017_Group1/blob/master/ui3.png)
@@ -25,15 +25,14 @@ Once the incident is selected, the user can create a danger zone based on a radi
 
 ### 3. Police Station Interface
 
-Once the road-blocks points are deployed, the user can push the button "shortest path to police stations", in order to calculate the shortest path from each station to the incident location. The routes distances then will be depicted in a table, in a way that every time the user click on the police station column, the calculated route to that station will be highlighted on the screen.
+Once the road-blocks points are deployed, the user can push the button "shortest path to police stations", in order to calculate the shortest path from each station to the incident location. The routes with distances then will be shown in a table. Every time the user click on one route in the table, the route will be highlighted on the map.
 
 The user could also choose one of the police stations and check information by clicking on the screen:
 
 - First, the user needs to activate the selection tool by pushing the button "select police station on the screen ".
 - When a station is chosen on the screen,  the user should push the button "show information" and another table will be created with detailed information about the selected police station.  
 
-Based on the road/ block points, the  shortest distance (least travel time) between a police station and incident location, 
-and the up-to-date police stations information,  the user will make decisions on how many police officers from which station will be deployed to the incident on which route.
+Based on the road/ block points, the  shortest distance (least travel time) between a police station and incident location and the up-to-date police stations information,  the user will make decisions on how many police officers from which station will be deployed to the incident on which route.
 
 ![](https://github.com/EnderPeter/GEO1005_2017_Group1/blob/master/ui4.png)
 
