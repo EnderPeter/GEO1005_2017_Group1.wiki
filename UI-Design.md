@@ -15,7 +15,7 @@ Once the situation is loaded, the user will be able to choose any of the inciden
 ![](https://github.com/EnderPeter/GEO1005_2017_Group1/blob/master/ui2.png)
 
 
-### 3. Roads Blocks Interface
+### 3. Roads-Blocks Interface
 Once the incident is selected, the user can create a danger zone based on a radius in meters. This radius will be decided by the user as it depends on different factors as the kind of weapons, if the terrorist is using vehicles or not, the incident location, and others. After a new buffer zone is created, the user is able to push "block Points" and to calculate the roads to be blocked by intersecting the border of the danger zone with the road network.The road-block points coordinates will be deployed in a table.
 
 
