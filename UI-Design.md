@@ -16,15 +16,13 @@ Once the situation is loaded, the user will be able to choose any of the inciden
 
 
 
+![](https://github.com/EnderPeter/GEO1005_2017_Group1/blob/master/ui4.png)
+
 ### 3. Police Station Interface
 
 ![](https://github.com/EnderPeter/GEO1005_2017_Group1/blob/master/ui3.png)
 
 
-
-
-
-![Incident Interface](https://github.com/EnderPeter/GEO1005_2017_Group1/blob/master/UI_2.JPG)
 
 4. Police Station Interface
 
