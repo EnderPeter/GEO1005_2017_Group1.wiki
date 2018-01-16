@@ -16,26 +16,27 @@ Once the situation is loaded, the user will be able to choose any of the inciden
 
 
 ### 3. Roads Blocks Interface
-
-
-
-
-
+Also, escape routes from incident location to nearby neighborhoods are market on the map. Commander could decide, how many police forces should be sent to which intersection to intercept the terrorists.
 
 
 ![](https://github.com/EnderPeter/GEO1005_2017_Group1/blob/master/ui4.png)
 
+
+
+
 ### 3. Police Station Interface
+
+Once the road-blocks points are deployed, the user can push the button "shortest path to police stations", in order to calculate the shortest path from each station to the incident location. The routes distances then will be depicted in a table, in a way that every time the user click on the police station column, the calculated route to that station will be highlighted on the screen.
+
+The user could also choose one of the police stations and check information by clicking on the screen:
+
+- First, the user needs to activate the selection tool by pushing the button "select police station on the screen ".
+- When a station is chosen on the screen,  the user should push the button "show information" and another table will be created with detailed information about the selected police station.  
+
+Based on the road/ block points, the  shortest distance (least travel time) between a police station and incident location, 
+and the up-to-date police stations information,  the user will make decisions on how many police officers from which station will be deployed to the incident on which route.
 
 ![](https://github.com/EnderPeter/GEO1005_2017_Group1/blob/master/ui3.png)
 
 
-
-4. Police Station Interface
-
-![Police Station Interface](https://github.com/EnderPeter/GEO1005_2017_Group1/blob/master/UI_3.JPG)
-
-5. Deployment Interface
-
-![Deployment Interface](https://github.com/EnderPeter/GEO1005_2017_Group1/blob/master/UI_4.JPG)
 
