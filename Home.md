@@ -4,6 +4,8 @@ Herrera M.
 Micha I.
 Wang X.
 
+Supervisors: Prof. Jorge Gil, Dr. Sisi Zlatanova (Technical University of Delft)
+
 PRS (Police Response System) is a Plugin developed for the course GEO1005 Spatial Decision Support Systems (SDSS) for Planning and Crisis Management at Delft University of Technology.  The plugin will be able to support decisions of police officers in catching terrorist attackers at the least possible cost. 
 
 ### Important Notes for the plugin test:
