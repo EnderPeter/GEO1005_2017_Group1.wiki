@@ -36,5 +36,8 @@ Based on the road/ block points, the  shortest distance (least travel time) betw
 
 ![](https://github.com/EnderPeter/GEO1005_2017_Group1/blob/master/ui4.png)
 
+### 4. Report Interface
+
+Under the tab of 'Report', the ‘Generate Report' button will create a fully report with all the information during this process (information about incident, dangerous zone radius, possible road blocks with their coordinates, how many officers/vehicles from which station should be deployed on which path to incident. This report could be exported as a text or csv file and delivered to each police officer on the field.
 
 
